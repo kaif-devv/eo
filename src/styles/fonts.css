@@ -1,0 +1,22 @@
+/*
+  Add local font files under src/assets/fonts and register them here.
+  Suggested pairing:
+  - Display: Instrument Serif, Cormorant Garamond, or another editorial serif.
+  - Body: DM Sans, Manrope, Inter, or another quiet interface sans.
+
+  Example:
+  @font-face {
+    font-family: "Instrument Serif";
+    src: url("../assets/fonts/instrument-serif.woff2") format("woff2");
+    font-display: swap;
+    font-weight: 400;
+    font-style: normal;
+  }
+*/
+
+:root {
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

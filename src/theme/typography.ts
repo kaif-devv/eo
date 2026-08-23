@@ -1,0 +1,95 @@
+export const fontFamilies = {
+  display: '"Instrument Serif", "Cormorant Garamond", Georgia, serif',
+  body: '"DM Sans", "Manrope", Inter, system-ui, sans-serif',
+};
+
+export const typography = {
+  fontFamily: fontFamilies.body,
+  htmlFontSize: 16,
+  fontSize: 16,
+  h1: {
+    fontFamily: fontFamilies.display,
+    fontSize: 'clamp(3.25rem, 9vw, 8.5rem)',
+    fontWeight: 400,
+    letterSpacing: 0,
+    lineHeight: 0.92,
+  },
+  h2: {
+    fontFamily: fontFamilies.display,
+    fontSize: 'clamp(2.5rem, 6vw, 6rem)',
+    fontWeight: 400,
+    letterSpacing: 0,
+    lineHeight: 0.98,
+  },
+  h3: {
+    fontFamily: fontFamilies.display,
+    fontSize: 'clamp(2rem, 4vw, 4rem)',
+    fontWeight: 400,
+    letterSpacing: 0,
+    lineHeight: 1,
+  },
+  h4: {
+    fontFamily: fontFamilies.display,
+    fontSize: 'clamp(1.6rem, 3vw, 2.75rem)',
+    fontWeight: 400,
+    letterSpacing: 0,
+    lineHeight: 1.08,
+  },
+  h5: {
+    fontFamily: fontFamilies.body,
+    fontSize: '1.15rem',
+    fontWeight: 700,
+    letterSpacing: 0,
+    lineHeight: 1.25,
+  },
+  h6: {
+    fontFamily: fontFamilies.body,
+    fontSize: '0.92rem',
+    fontWeight: 700,
+    letterSpacing: '0.08em',
+    lineHeight: 1.35,
+    textTransform: 'uppercase' as const,
+  },
+  subtitle1: {
+    fontSize: 'clamp(1.15rem, 1.7vw, 1.45rem)',
+    fontWeight: 400,
+    lineHeight: 1.55,
+  },
+  subtitle2: {
+    fontSize: '0.9rem',
+    fontWeight: 700,
+    letterSpacing: '0.08em',
+    lineHeight: 1.4,
+    textTransform: 'uppercase' as const,
+  },
+  body1: {
+    fontSize: '1rem',
+    fontWeight: 400,
+    lineHeight: 1.75,
+  },
+  body2: {
+    fontSize: '0.92rem',
+    fontWeight: 400,
+    lineHeight: 1.7,
+  },
+  overline: {
+    fontSize: '0.72rem',
+    fontWeight: 800,
+    letterSpacing: '0.16em',
+    lineHeight: 1.6,
+    textTransform: 'uppercase' as const,
+  },
+  caption: {
+    fontSize: '0.78rem',
+    fontWeight: 600,
+    letterSpacing: '0.06em',
+    lineHeight: 1.5,
+  },
+  button: {
+    fontSize: '0.76rem',
+    fontWeight: 700,
+    letterSpacing: '0.1em',
+    lineHeight: 1.2,
+    textTransform: 'uppercase' as const,
+  },
+};

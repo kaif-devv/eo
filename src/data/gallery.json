@@ -1,0 +1,44 @@
+[
+  {
+    "id": "dining-room",
+    "title": "Dining Room",
+    "category": "Interior",
+    "alt": "Warm restaurant dining room with tables and hanging lights",
+    "image": "dining-room.jpg"
+  },
+  {
+    "id": "open-fire",
+    "title": "Open Fire",
+    "category": "Kitchen",
+    "alt": "Open fire grill with skewers over flames",
+    "image": "open-fire-gallery.jpg"
+  },
+  {
+    "id": "pasta-table",
+    "title": "Pasta Table",
+    "category": "Food",
+    "alt": "Pasta bowl on a restaurant table",
+    "image": "pasta-table.jpg"
+  },
+  {
+    "id": "wine-service",
+    "title": "Wine Service",
+    "category": "Wine",
+    "alt": "Red wine being poured into a glass by candlelight",
+    "image": "wine-service.jpg"
+  },
+  {
+    "id": "corner-table",
+    "title": "Corner Table",
+    "category": "Dining",
+    "alt": "Intimate wooden corner table inside a restaurant",
+    "image": "corner-table.jpg"
+  },
+  {
+    "id": "chef-pass",
+    "title": "Chef's Pass",
+    "category": "Kitchen",
+    "alt": "Chef at the pass with a small flame",
+    "image": "chef-pass.jpg"
+  }
+]

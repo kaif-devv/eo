@@ -1,0 +1,24 @@
+<svg width="1400" height="1800" viewBox="0 0 1400 1800" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Atmospheric restaurant hero placeholder</title>
+  <desc id="desc">A warm abstract placeholder for future restaurant photography.</desc>
+  <rect width="1400" height="1800" fill="#171613"/>
+  <rect width="1400" height="1800" fill="url(#ember)"/>
+  <path d="M0 1320C200 1236 350 1230 538 1327C783 1454 984 1430 1400 1260V1800H0V1320Z" fill="#687052" fill-opacity="0.28"/>
+  <path d="M1040 0C969 227 996 414 1121 560C1240 699 1272 850 1198 1014C1128 1170 1128 1355 1278 1800H1400V0H1040Z" fill="#A7472A" fill-opacity="0.36"/>
+  <circle cx="356" cy="1124" r="404" fill="#D8C8AF" fill-opacity="0.08"/>
+  <circle cx="394" cy="1056" r="230" fill="#A7472A" fill-opacity="0.16"/>
+  <path d="M166 1290C306 1162 460 1110 628 1133C816 1159 948 1106 1024 974" stroke="#F4EFE6" stroke-opacity="0.2" stroke-width="2"/>
+  <path d="M236 1386C414 1284 570 1250 704 1284C868 1325 1034 1279 1202 1144" stroke="#F4EFE6" stroke-opacity="0.14" stroke-width="2"/>
+  <g opacity="0.42">
+    <path d="M735 606C735 525 788 456 862 432C818 481 806 544 828 611C849 673 829 732 772 768C746 725 735 671 735 606Z" fill="#F4EFE6" fill-opacity="0.12"/>
+    <path d="M817 782C901 719 939 630 912 516C995 583 1037 680 1016 779C996 877 927 943 827 975C839 914 835 850 817 782Z" fill="#A7472A" fill-opacity="0.38"/>
+  </g>
+  <rect x="58" y="58" width="1284" height="1684" stroke="#F4EFE6" stroke-opacity="0.12" stroke-width="2"/>
+  <defs>
+    <radialGradient id="ember" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(472 1024) rotate(63.4) scale(862 651)">
+      <stop stop-color="#A7472A" stop-opacity="0.44"/>
+      <stop offset="0.48" stop-color="#687052" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#171613" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "charred-octopus",
+    "name": "Charred Octopus",
+    "description": "Tender Mediterranean octopus slow-cooked until succulent, then charred over an open flame for a smoky finish. Served with creamy white bean purée, preserved lemon, fresh parsley, smoked paprika and extra virgin olive oil. Approx. 370 kcal | 38g protein.",
+    "price": "24.99",
+    "image": "charred-octopus.jpg",
+    "imageAlt": "Charred octopus with lime and sauce"
+  },
+  {
+    "id": "whole-branzino",
+    "name": "Whole Branzino",
+    "description": "Whole Mediterranean sea bass roasted with fresh herbs until tender and flaky, finished with a vibrant olive relish, grilled lemon, extra virgin olive oil and flaky sea salt. Served with seasonal greens for a fresh, balanced finish. Approx. 540 kcal | 58g protein.",
+    "price": "38.99",
+    "image": "whole-branzino.jpg",
+    "imageAlt": "Whole branzino with grilled lemon and herbs"
+  },
+  {
+    "id": "wild-mushroom-tagliatelle",
+    "name": "Wild Mushroom Tagliatelle",
+    "description": "Fresh ribbon pasta tossed with a selection of sautéed wild mushrooms, nutty brown butter, fragrant sage and aged parmesan. Finished with a delicate porcini reduction and freshly cracked black pepper for a rich, earthy flavour. Approx. 680 kcal | 24g protein.",
+    "price": "25.99",
+    "image": "tagliatelle.jpg",
+    "imageAlt": "Tagliatelle lifted from a bowl of pasta"
+  }
+]

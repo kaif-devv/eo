@@ -1,0 +1,20 @@
+[
+  {
+    "id": "evening-table",
+    "quote": "An effortlessly beautiful restaurant where the food feels just as considered as the room.",
+    "source": "The Evening Table",
+    "rating": 5
+  },
+  {
+    "id": "city-supper",
+    "quote": "Quietly elegant, warm, and deeply memorable.",
+    "source": "City Supper",
+    "rating": 5
+  },
+  {
+    "id": "mumbai-table",
+    "quote": "A modern Mediterranean room with old-world patience.",
+    "source": "Pennsylvania Table Guide",
+    "rating": 5
+  }
+]

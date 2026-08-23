@@ -1,0 +1,152 @@
+{
+  "name": "Ember & Olive",
+  "tagline": "Mediterranean Kitchen",
+  "hero": {
+    "eyebrow": "Mediterranean Kitchen",
+    "titleLine1": "Gather around the fire.",
+    "titleLine2": "Stay for the evening.",
+    "description": "A modern Mediterranean kitchen built around seasonal produce, open flames and generous plates.",
+    "primaryButton": "Open the Menu",
+    "secondaryButton": "Reserve a Table",
+    "image": "hero.jpg",
+    "imageAlt": "Open flame cooking in the restaurant kitchen"
+  },
+  "philosophy": {
+    "label": "Our Philosophy",
+    "statement": [
+      "We cook with fire,",
+      "follow the seasons,",
+      "and leave room for",
+      "good conversation."
+    ],
+    "description": "Ember & Olive celebrates uncomplicated Mediterranean food built around exceptional produce, open flames and generous tables."
+  },
+  "featuredDishes": {
+    "label": "Featured Dishes",
+    "title": "Seasonal plates from the fire.",
+    "description": "A short selection from the autumn menu, featuring dishes we return to all season."
+  },
+  "visualInterlude": {
+    "statement": [
+      "Open fire.",
+      "Good wine.",
+      "No rush."
+    ],
+    "image": "open-fire.jpg",
+    "imageAlt": "Open fire pan in a restaurant kitchen"
+  },
+  "story": {
+    "label": "Our Story",
+    "title": "Born from long lunches and open fires.",
+    "summary": "Chef Elena Rossi spent a decade cooking along the Mediterranean coast before opening Ember & Olive.",
+    "description": "The menu changes with the seasons but the idea has not: buy exceptional ingredients, cook them simply, and serve them generously.",
+    "ctaLabel": "Read Our Story",
+    "image": "chef.jpg",
+    "imageAlt": "Chef cooking over an open flame"
+  },
+  "marquee": {
+    "items": [
+      "Local produce",
+      "Open fire",
+      "Natural wine",
+      "Seasonal menu",
+      "House bread",
+      "Good company"
+    ]
+  },
+  "gallerySection": {
+    "label": "Gallery",
+    "title": "A room made for slow evenings.",
+    "description": "Quiet textures, warm tables, open flames and plates meant to be shared."
+  },
+  "reviewsSection": {
+    "label": "Reviews",
+    "title": "Kind words from the table."
+  },
+  "reservation": {
+    "label": "Reservations",
+    "title": "Dinner is better around a table.",
+    "description": "Tuesday to Sunday / 5:00 PM to 11:00 PM",
+    "buttonLabel": "Reserve a Table",
+    "dialogTitle": "Reserve your table",
+    "guestLabel": "Guests",
+    "dateLabel": "Date",
+    "timeLabel": "Time",
+    "nameLabel": "Name",
+    "phoneLabel": "Phone number",
+    "otpLabel": "Enter 6-digit OTP",
+    "sendOtpLabel": "Send OTP",
+    "otpSentLabel": "OTP sent",
+    "submitOtpLabel": "Submit OTP",
+    "detailsTitle": "Your details",
+    "confirmationTitle": "Congratulations",
+    "confirmationMessage": "Your table is reserved. You will receive a confirmation text message on your number. Please reach 10 minutes prior to your reservation time.",
+    "times": [
+      "7:00 PM",
+      "7:30 PM",
+      "8:00 PM",
+      "8:30 PM",
+      "9:00 PM",
+      "9:30 PM"
+    ]
+  },
+  "visitSection": {
+    "label": "Visit Us",
+    "title": "Find us in West Chester.",
+    "mapLabel": "West Chester / Pennsylvania",
+    "mapLinkLabel": "Open in Google Maps",
+    "mapUrl": "https://maps.app.goo.gl/wvaa7wCgjTkppKqv7",
+    "mapEmbedUrl": "https://www.google.com/maps?q=39.9918628,-75.5788669&z=15&output=embed"
+  },
+  "location": {
+    "area": "West Chester",
+    "city": "Pennsylvania",
+    "address": "18 Olive Street, West Chester, Pennsylvania"
+  },
+  "contact": {
+    "phone": "+91 22 5555 0180",
+    "email": "hello@emberandolive.example"
+  },
+  "navigation": [
+    {
+      "label": "Menu",
+      "to": "/menu"
+    },
+    {
+      "label": "Our Story",
+      "to": "/about"
+    },
+    {
+      "label": "Gallery",
+      "to": "/#gallery"
+    },
+    {
+      "label": "Visit",
+      "to": "/#visit"
+    }
+  ],
+  "openingHours": [
+    {
+      "days": "Tuesday-Thursday",
+      "hours": "5 PM - 11 PM"
+    },
+    {
+      "days": "Friday-Saturday",
+      "hours": "5 PM - Midnight"
+    },
+    {
+      "days": "Sunday",
+      "hours": "5 PM - 10:30 PM"
+    }
+  ],
+  "socialLinks": [
+    {
+      "label": "Instagram",
+      "href": "https://instagram.com/"
+    },
+    {
+      "label": "Facebook",
+      "href": "https://facebook.com/"
+    }
+  ]
+}

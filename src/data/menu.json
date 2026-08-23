@@ -1,0 +1,553 @@
+{
+  "currency": "$",
+  "season": "Autumn 2026",
+  "page": {
+    "title": "Continental Dinner Menu",
+    "description": "A contemporary continental menu inspired by the kitchens of Europe, featuring seasonal produce, fresh seafood, premium meats, handmade pasta and classic desserts.",
+    "hint": "Open the cover, flip through the sections, or jump directly to a category. Use the page corners, swipe, buttons, category links, or keyboard arrows."
+  },
+  "preview": {
+    "label": "Chef's Menu Preview",
+    "title": "A few things worth lingering over.",
+    "description": "Discover a selection of our favourite dishes before exploring the complete dinner menu.",
+    "ctaLabel": "View Full Menu",
+    "categories": [
+      {
+        "id": "small-plates",
+        "label": "Small Plates",
+        "items": [
+          {
+            "name": "Burrata & Charred Grapes",
+            "description": "Creamy Italian burrata served with flame-charred grapes, fresh basil, extra virgin olive oil, aged balsamic and toasted sourdough. Approx. 420 kcal | 19g protein.",
+            "price": "16.99"
+          },
+          {
+            "name": "Sea Bass Crudo",
+            "description": "Thinly sliced sea bass dressed with blood orange, fresh chilli, shaved fennel, citrus oil and sea salt. Approx. 240 kcal | 27g protein.",
+            "price": "19.99"
+          },
+          {
+            "name": "Roasted Aubergine",
+            "description": "Slow-roasted aubergine with tahini, pomegranate, mint, toasted sesame and a light lemon dressing. Approx. 310 kcal | 8g protein.",
+            "price": "15.99"
+          },
+          {
+            "name": "Truffle Mushroom Crostini",
+            "description": "Wild mushrooms sautéed with garlic and thyme over toasted sourdough, finished with truffle cream and shaved parmesan. Approx. 390 kcal | 14g protein.",
+            "price": "17.99"
+          }
+        ]
+      },
+      {
+        "id": "from-the-fire",
+        "label": "From The Fire",
+        "items": [
+          {
+            "name": "Charred Octopus",
+            "description": "Tender octopus grilled over open flame with white bean purée, preserved lemon, parsley, smoked paprika and olive oil. Approx. 370 kcal | 38g protein.",
+            "price": "24.99"
+          },
+          {
+            "name": "Lamb Skewers",
+            "description": "Herb-marinated lamb grilled over charcoal and served with smoked yoghurt, oregano, sumac and grilled flatbread. Approx. 510 kcal | 42g protein.",
+            "price": "27.99"
+          },
+          {
+            "name": "Ember-Grilled Prawns",
+            "description": "Large prawns grilled over embers with garlic herb butter, lemon, parsley and a touch of smoked chilli. Approx. 340 kcal | 36g protein.",
+            "price": "29.99"
+          },
+          {
+            "name": "Herb-Grilled Chicken",
+            "description": "Free-range chicken marinated with rosemary, thyme, garlic and lemon, flame-grilled and served with roasted shallots. Approx. 490 kcal | 52g protein.",
+            "price": "26.99"
+          }
+        ]
+      },
+      {
+        "id": "mains",
+        "label": "Mains",
+        "items": [
+          {
+            "name": "Saffron Risotto",
+            "description": "Creamy Arborio rice infused with saffron, roasted autumn squash, pecorino, thyme and brown butter. Approx. 590 kcal | 18g protein.",
+            "price": "26.99"
+          },
+          {
+            "name": "Whole Branzino",
+            "description": "Whole Mediterranean sea bass roasted with herbs and served with olive relish, grilled lemon and seasonal greens. Approx. 540 kcal | 58g protein.",
+            "price": "38.99"
+          },
+          {
+            "name": "Wild Mushroom Tagliatelle",
+            "description": "Fresh ribbon pasta with wild mushrooms, brown butter, sage, parmesan and a delicate porcini reduction. Approx. 680 kcal | 24g protein.",
+            "price": "25.99"
+          },
+          {
+            "name": "Beef Tenderloin",
+            "description": "Grilled beef tenderloin with potato gratin, roasted vegetables and a classic red wine jus. Approx. 760 kcal | 55g protein.",
+            "price": "42.99"
+          }
+        ]
+      },
+      {
+        "id": "desserts",
+        "label": "Desserts",
+        "items": [
+          {
+            "name": "Olive Oil Cake",
+            "description": "Moist olive oil and citrus cake served with orange cream, toasted almonds and candied zest. Approx. 430 kcal | 7g protein.",
+            "price": "12.99"
+          },
+          {
+            "name": "Burnt Honey Panna Cotta",
+            "description": "Silky vanilla panna cotta sweetened with burnt honey and served with fresh figs, pistachio and sea salt. Approx. 390 kcal | 8g protein.",
+            "price": "13.99"
+          },
+          {
+            "name": "Dark Chocolate Semifreddo",
+            "description": "Rich dark chocolate semifreddo with espresso, extra virgin olive oil, cocoa crumble and sea salt. Approx. 470 kcal | 9g protein.",
+            "price": "14.99"
+          }
+        ]
+      },
+      {
+        "id": "drinks",
+        "label": "Wine & Drinks",
+        "items": [
+          {
+            "name": "House Spritz",
+            "description": "A refreshing aperitivo with citrus, sparkling wine, soda and fresh orange. Approx. 160 kcal | 0g protein.",
+            "price": "14.99"
+          },
+          {
+            "name": "Santorini Assyrtiko",
+            "description": "Crisp Greek white wine with mineral, lemon and saline notes. Approx. 125 kcal | 0g protein per glass.",
+            "price": "16.99"
+          },
+          {
+            "name": "Fig Leaf Negroni",
+            "description": "Aromatic gin, bitter orange aperitif and vermouth infused with fragrant fig leaf. Approx. 190 kcal | 0g protein.",
+            "price": "17.99"
+          }
+        ]
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "soups",
+      "title": "Soups",
+      "subtitle": "Warm beginnings",
+      "description": "Comforting seasonal soups prepared daily using fresh vegetables, herbs and traditional European techniques.",
+      "items": [
+        {
+          "name": "French Onion Soup",
+          "description": "Slow-caramelized onions simmered in a rich beef broth, topped with toasted baguette and melted Gruyère cheese. Approx. 390 kcal | 18g protein.",
+          "price": "13.99"
+        },
+        {
+          "name": "Roasted Pumpkin Soup",
+          "description": "Autumn pumpkin roasted with thyme and garlic, blended until smooth and finished with crème fraîche and pumpkin seeds. Approx. 280 kcal | 7g protein.",
+          "price": "11.99"
+        },
+        {
+          "name": "Wild Mushroom Velouté",
+          "description": "Creamy forest mushroom soup with porcini, thyme, roasted garlic, truffle oil and sourdough croutons. Approx. 320 kcal | 9g protein.",
+          "price": "14.99"
+        }
+      ]
+    },
+    {
+      "id": "starters",
+      "title": "Starters",
+      "subtitle": "To begin",
+      "description": "Light and vibrant starters inspired by Mediterranean and modern European flavours.",
+      "items": [
+        {
+          "name": "Burrata & Charred Grapes",
+          "description": "Creamy Italian burrata with flame-charred grapes, fresh basil, extra virgin olive oil, aged balsamic and toasted sourdough. Approx. 420 kcal | 19g protein.",
+          "price": "16.99"
+        },
+        {
+          "name": "Sea Bass Crudo",
+          "description": "Fresh sea bass sliced thin and dressed with blood orange, chilli, shaved fennel, citrus oil and Mediterranean sea salt. Approx. 240 kcal | 27g protein.",
+          "price": "19.99"
+        },
+        {
+          "name": "Roasted Aubergine",
+          "description": "Slow-roasted aubergine with tahini, pomegranate seeds, mint, toasted sesame and lemon dressing. Approx. 310 kcal | 8g protein.",
+          "price": "15.99"
+        },
+        {
+          "name": "Beef Carpaccio",
+          "description": "Paper-thin slices of beef tenderloin with rocket, capers, parmesan, Dijon dressing and extra virgin olive oil. Approx. 290 kcal | 29g protein.",
+          "price": "21.99"
+        },
+        {
+          "name": "Truffle Mushroom Crostini",
+          "description": "Sautéed wild mushrooms with thyme and garlic on toasted sourdough, finished with truffle cream and shaved parmesan. Approx. 390 kcal | 14g protein.",
+          "price": "17.99"
+        },
+        {
+          "name": "Crispy Calamari",
+          "description": "Lightly dusted calamari fried until crisp and served with lemon, parsley, roasted garlic aioli and smoked paprika. Approx. 410 kcal | 28g protein.",
+          "price": "18.99"
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "title": "Salads",
+      "subtitle": "Fresh & seasonal",
+      "description": "Seasonal vegetables, artisan cheeses and vibrant dressings, served as a starter or a lighter main.",
+      "items": [
+        {
+          "name": "Classic Caesar Salad",
+          "description": "Crisp romaine lettuce, parmesan, sourdough croutons and traditional Caesar dressing. Approx. 360 kcal | 14g protein.",
+          "price": "14.99"
+        },
+        {
+          "name": "Grilled Chicken Caesar",
+          "description": "Classic Caesar salad topped with herb-marinated grilled chicken breast and shaved parmesan. Approx. 520 kcal | 48g protein.",
+          "price": "19.99"
+        },
+        {
+          "name": "Roasted Beetroot & Goat Cheese",
+          "description": "Roasted beetroot with goat cheese, rocket, toasted walnuts, orange segments and balsamic dressing. Approx. 390 kcal | 13g protein.",
+          "price": "16.99"
+        },
+        {
+          "name": "Mediterranean Quinoa Salad",
+          "description": "Quinoa, cucumber, cherry tomatoes, olives, roasted peppers, feta, fresh herbs and lemon vinaigrette. Approx. 430 kcal | 16g protein.",
+          "price": "17.99"
+        }
+      ]
+    },
+    {
+      "id": "fire",
+      "title": "From The Fire",
+      "subtitle": "Open flame",
+      "description": "Meat and seafood cooked over live fire for deep, smoky flavours and a beautifully charred finish.",
+      "items": [
+        {
+          "name": "Charred Octopus",
+          "description": "Tender octopus grilled over open flame with white bean purée, preserved lemon, parsley, smoked paprika and olive oil. Approx. 370 kcal | 38g protein.",
+          "price": "24.99"
+        },
+        {
+          "name": "Lamb Skewers",
+          "description": "Herb-marinated lamb grilled over charcoal with smoked yoghurt, oregano, sumac and warm flatbread. Approx. 510 kcal | 42g protein.",
+          "price": "27.99"
+        },
+        {
+          "name": "Ember-Grilled Prawns",
+          "description": "Large shell-on prawns grilled over embers and glazed with garlic herb butter, lemon and parsley. Approx. 340 kcal | 36g protein.",
+          "price": "29.99"
+        },
+        {
+          "name": "Herb-Grilled Chicken",
+          "description": "Free-range chicken breast marinated in rosemary, thyme, lemon and garlic, served with roasted shallots and natural jus. Approx. 490 kcal | 52g protein.",
+          "price": "26.99"
+        },
+        {
+          "name": "Grilled Lamb Chops",
+          "description": "French-trimmed lamb chops with rosemary, roasted garlic, mint salsa verde and grilled seasonal vegetables. Approx. 680 kcal | 52g protein.",
+          "price": "39.99"
+        }
+      ]
+    },
+    {
+      "id": "pasta-risotto",
+      "title": "Pasta & Risotto",
+      "subtitle": "Handcrafted classics",
+      "description": "Fresh pasta and slow-cooked risotto inspired by traditional Italian kitchens and seasonal European produce.",
+      "items": [
+        {
+          "name": "Wild Mushroom Tagliatelle",
+          "description": "Fresh tagliatelle with wild mushrooms, porcini reduction, sage, brown butter and aged parmesan. Approx. 680 kcal | 24g protein.",
+          "price": "25.99"
+        },
+        {
+          "name": "Seafood Linguine",
+          "description": "Linguine tossed with prawns, calamari, mussels and clams in a tomato, garlic, chilli and white wine sauce. Approx. 720 kcal | 46g protein.",
+          "price": "31.99"
+        },
+        {
+          "name": "Truffle Ricotta Ravioli",
+          "description": "House-made ravioli filled with ricotta and spinach, served in brown butter with sage, parmesan and black truffle. Approx. 650 kcal | 27g protein.",
+          "price": "28.99"
+        },
+        {
+          "name": "Saffron Risotto",
+          "description": "Creamy Arborio rice infused with saffron and finished with roasted squash, pecorino, thyme and brown butter. Approx. 590 kcal | 18g protein.",
+          "price": "26.99"
+        },
+        {
+          "name": "Prawn & Lemon Risotto",
+          "description": "Creamy risotto with grilled prawns, lemon zest, mascarpone, parsley and aged parmesan. Approx. 640 kcal | 32g protein.",
+          "price": "29.99"
+        }
+      ]
+    },
+    {
+      "id": "seafood",
+      "title": "Seafood",
+      "subtitle": "From the coast",
+      "description": "Fresh fish and shellfish prepared with Mediterranean herbs, seasonal vegetables and delicate sauces.",
+      "items": [
+        {
+          "name": "Whole Branzino",
+          "description": "Whole Mediterranean sea bass roasted with herbs, olive relish, grilled lemon and seasonal greens. Approx. 540 kcal | 58g protein.",
+          "price": "38.99"
+        },
+        {
+          "name": "Pan-Seared Salmon",
+          "description": "Crispy-skinned salmon with crushed baby potatoes, wilted spinach and lemon beurre blanc. Approx. 690 kcal | 49g protein.",
+          "price": "34.99"
+        },
+        {
+          "name": "Herb-Crusted Cod",
+          "description": "Atlantic cod baked with a parsley and herb crust, served with pea purée, asparagus and white wine sauce. Approx. 520 kcal | 47g protein.",
+          "price": "32.99"
+        },
+        {
+          "name": "Garlic Butter Prawns",
+          "description": "Jumbo prawns sautéed in garlic butter with white wine, chilli, parsley and charred lemon, served with grilled bread. Approx. 510 kcal | 43g protein.",
+          "price": "33.99"
+        }
+      ]
+    },
+    {
+      "id": "meat-poultry",
+      "title": "Meat & Poultry",
+      "subtitle": "Continental favourites",
+      "description": "Premium cuts prepared with classic European sauces, seasonal vegetables and carefully selected accompaniments.",
+      "items": [
+        {
+          "name": "Beef Tenderloin",
+          "description": "Grilled beef tenderloin served with potato gratin, roasted vegetables and a full-bodied red wine jus. Approx. 760 kcal | 55g protein.",
+          "price": "42.99"
+        },
+        {
+          "name": "Steak Frites",
+          "description": "Grilled sirloin steak with crisp French fries, dressed leaves and classic peppercorn sauce. Approx. 920 kcal | 58g protein.",
+          "price": "36.99"
+        },
+        {
+          "name": "Duck Breast à l'Orange",
+          "description": "Pan-roasted duck breast with orange reduction, celeriac purée, glazed carrots and seasonal greens. Approx. 740 kcal | 46g protein.",
+          "price": "37.99"
+        },
+        {
+          "name": "Chicken Milanese",
+          "description": "Crisp parmesan-breaded chicken breast topped with rocket, cherry tomatoes, lemon and shaved parmesan. Approx. 710 kcal | 54g protein.",
+          "price": "27.99"
+        },
+        {
+          "name": "Slow-Braised Beef Short Rib",
+          "description": "Red wine-braised beef short rib with creamy mashed potato, glazed carrots, pearl onions and rich braising jus. Approx. 890 kcal | 59g protein.",
+          "price": "39.99"
+        }
+      ]
+    },
+    {
+      "id": "vegetarian",
+      "title": "Vegetarian",
+      "subtitle": "From the garden",
+      "description": "Vegetable-led dishes created with seasonal ingredients, grains, artisan cheeses and aromatic herbs.",
+      "items": [
+        {
+          "name": "Roasted Pumpkin Gnocchi",
+          "description": "Soft potato gnocchi with roasted pumpkin, sage butter, toasted hazelnuts and parmesan. Approx. 650 kcal | 19g protein.",
+          "price": "23.99"
+        },
+        {
+          "name": "Mediterranean Vegetable Tart",
+          "description": "Flaky pastry filled with courgette, aubergine, peppers, tomato, goat cheese and fresh herbs. Approx. 560 kcal | 17g protein.",
+          "price": "22.99"
+        },
+        {
+          "name": "Spinach & Ricotta Cannelloni",
+          "description": "Baked pasta filled with spinach and ricotta, layered with tomato sauce, béchamel and parmesan. Approx. 690 kcal | 29g protein.",
+          "price": "24.99"
+        },
+        {
+          "name": "Grilled Cauliflower Steak",
+          "description": "Thick-cut cauliflower grilled over open flame with romesco sauce, toasted almonds, herbs and crispy chickpeas. Approx. 430 kcal | 16g protein.",
+          "price": "21.99"
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "title": "Sides",
+      "subtitle": "For sharing",
+      "description": "Classic accompaniments designed to complement dishes from the grill, sea and garden.",
+      "items": [
+        {
+          "name": "Charred Greens",
+          "description": "Seasonal green vegetables charred with garlic, fresh lemon and extra virgin olive oil. Approx. 160 kcal | 6g protein.",
+          "price": "9.99"
+        },
+        {
+          "name": "Crisp Potatoes",
+          "description": "Twice-cooked baby potatoes with rosemary, roasted garlic aioli and flaky sea salt. Approx. 330 kcal | 6g protein.",
+          "price": "10.99"
+        },
+        {
+          "name": "House Bread",
+          "description": "Warm artisan sourdough served with cultured butter and smoked sea salt. Approx. 360 kcal | 10g protein.",
+          "price": "8.99"
+        },
+        {
+          "name": "Truffle Parmesan Fries",
+          "description": "Golden French fries tossed with truffle oil, grated parmesan and chopped parsley. Approx. 480 kcal | 10g protein.",
+          "price": "12.99"
+        },
+        {
+          "name": "Potato Gratin",
+          "description": "Thinly sliced potatoes baked with cream, garlic, thyme and Gruyère until golden. Approx. 410 kcal | 12g protein.",
+          "price": "11.99"
+        },
+        {
+          "name": "Grilled Asparagus",
+          "description": "Fresh asparagus grilled with lemon, parmesan and extra virgin olive oil. Approx. 180 kcal | 9g protein.",
+          "price": "11.99"
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "title": "Desserts",
+      "subtitle": "To finish",
+      "description": "Classic European desserts with contemporary seasonal touches.",
+      "items": [
+        {
+          "name": "Olive Oil Cake",
+          "description": "Moist olive oil and citrus cake with orange cream, toasted almonds and candied citrus zest. Approx. 430 kcal | 7g protein.",
+          "price": "12.99"
+        },
+        {
+          "name": "Burnt Honey Panna Cotta",
+          "description": "Silky vanilla panna cotta sweetened with burnt honey and served with fig, pistachio and sea salt. Approx. 390 kcal | 8g protein.",
+          "price": "13.99"
+        },
+        {
+          "name": "Dark Chocolate Semifreddo",
+          "description": "Dark chocolate semifreddo with espresso, cocoa crumble, olive oil and flaky sea salt. Approx. 470 kcal | 9g protein.",
+          "price": "14.99"
+        },
+        {
+          "name": "Classic Tiramisu",
+          "description": "Espresso-soaked savoiardi layered with mascarpone cream and finished with dark cocoa. Approx. 490 kcal | 9g protein.",
+          "price": "13.99"
+        },
+        {
+          "name": "Crème Brûlée",
+          "description": "Classic vanilla bean custard topped with a crisp caramelized sugar crust and seasonal berries. Approx. 410 kcal | 7g protein.",
+          "price": "13.99"
+        },
+        {
+          "name": "Warm Chocolate Fondant",
+          "description": "Dark chocolate fondant with a molten centre, served with vanilla bean ice cream and berry compote. Approx. 610 kcal | 10g protein.",
+          "price": "15.99"
+        },
+        {
+          "name": "Apple Tarte Tatin",
+          "description": "Caramelised apple tart baked with buttery pastry and served warm with vanilla crème fraîche. Approx. 520 kcal | 6g protein.",
+          "price": "14.99"
+        }
+      ]
+    },
+    {
+      "id": "cheese",
+      "title": "European Cheese",
+      "subtitle": "After dinner",
+      "description": "A curated selection of European cheeses accompanied by preserves, fruit, nuts and artisan crackers.",
+      "items": [
+        {
+          "name": "Three Cheese Selection",
+          "description": "Chef's selection of three artisan cheeses served with fig preserve, grapes, walnuts and crisp crackers. Approx. 520 kcal | 25g protein.",
+          "price": "18.99"
+        },
+        {
+          "name": "Five Cheese Selection",
+          "description": "A tasting of five European cheeses ranging from soft and creamy to aged and full-flavoured, served with traditional accompaniments. Approx. 720 kcal | 36g protein.",
+          "price": "26.99"
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "title": "Wine & Drinks",
+      "subtitle": "By the glass",
+      "description": "Classic cocktails, carefully selected European wines and refreshing alcohol-free options.",
+      "items": [
+        {
+          "name": "House Spritz",
+          "description": "Aperitivo, fresh citrus, sparkling wine and soda served over ice. Approx. 160 kcal | 0g protein.",
+          "price": "14.99"
+        },
+        {
+          "name": "Santorini Assyrtiko",
+          "description": "Crisp Greek white wine characterised by mineral, lemon and saline notes. Approx. 125 kcal | 0g protein per glass.",
+          "price": "16.99"
+        },
+        {
+          "name": "Fig Leaf Negroni",
+          "description": "Gin, bitter orange aperitif and sweet vermouth infused with aromatic fig leaf. Approx. 190 kcal | 0g protein.",
+          "price": "17.99"
+        },
+        {
+          "name": "French 75",
+          "description": "Gin shaken with fresh lemon and sugar, finished with chilled sparkling wine. Approx. 175 kcal | 0g protein.",
+          "price": "16.99"
+        },
+        {
+          "name": "Classic Old Fashioned",
+          "description": "Bourbon stirred with aromatic bitters and raw sugar, finished with orange peel. Approx. 180 kcal | 0g protein.",
+          "price": "18.99"
+        },
+        {
+          "name": "Mediterranean Tonic",
+          "description": "Alcohol-free botanical spirit with premium tonic, rosemary, grapefruit and juniper. Approx. 85 kcal | 0g protein.",
+          "price": "10.99"
+        }
+      ]
+    },
+    {
+      "id": "coffee-tea",
+      "title": "Coffee & Tea",
+      "subtitle": "A final pause",
+      "description": "Freshly brewed coffee, premium teas and traditional after-dinner favourites.",
+      "items": [
+        {
+          "name": "Espresso",
+          "description": "Double-shot speciality espresso with a rich crema and dark chocolate finish. Approx. 10 kcal | 1g protein.",
+          "price": "4.99"
+        },
+        {
+          "name": "Cappuccino",
+          "description": "Double espresso topped with steamed milk and a smooth layer of microfoam. Approx. 130 kcal | 7g protein.",
+          "price": "5.99"
+        },
+        {
+          "name": "Café Latte",
+          "description": "Double espresso blended with silky steamed milk for a smooth, balanced coffee. Approx. 170 kcal | 9g protein.",
+          "price": "5.99"
+        },
+        {
+          "name": "English Breakfast Tea",
+          "description": "Full-bodied traditional black tea served with your choice of milk or fresh lemon. Approx. 5 kcal | 0g protein.",
+          "price": "4.99"
+        },
+        {
+          "name": "Fresh Mint Tea",
+          "description": "Fresh mint leaves gently infused in hot water for a clean and refreshing finish. Approx. 5 kcal | 0g protein.",
+          "price": "4.99"
+        }
+      ]
+    }
+  ]
+}
